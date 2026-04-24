@@ -1,0 +1,37 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "airesearch"
+version = "0.1.0"
+description = "A daily scout that compiles a research digest from RSS sources and scores it with an LLM."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "Andrey Kireykov", email = "akireykov@nes.ru" }]
+dependencies = [
+  "feedparser>=6.0.11",
+  "pyyaml>=6.0.1",
+  "python-dotenv>=1.0.1",
+  "anthropic>=0.25.0",
+  "openai>=1.30.0",
+  "requests>=2.31.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0.0", "ruff>=0.4.0"]
+
+[project.scripts]
+airesearch = "airesearch.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py311"

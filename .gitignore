@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.pytest_cache/
+.ruff_cache/
+.DS_Store
+._*
+dist/
+build/
+seen-articles.json
+
+# Obsidian runtime
+vault/.obsidian/workspace*
+vault/.obsidian/cache
+vault/.obsidian/plugins/*/data.json
+
+# Generated digests are kept (they're the product). Uncomment to exclude:
+# vault/wiki/digests/*.md

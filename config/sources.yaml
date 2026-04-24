@@ -1,0 +1,35 @@
+# AIResearch sources — v0.1 is RSS-only. Disable a source by setting enabled: false.
+
+sources:
+  - name: Andrej Karpathy
+    kind: rss
+    url: https://karpathy.github.io/feed.xml
+    enabled: true
+
+  - name: Google DeepMind
+    kind: rss
+    url: https://deepmind.google/blog/rss.xml
+    enabled: true
+
+  - name: BAIR Blog
+    kind: rss
+    url: https://bair.berkeley.edu/blog/feed.xml
+    enabled: true
+
+  - name: Ethan Mollick
+    kind: rss
+    url: https://www.oneusefulthing.org/feed
+    enabled: true
+
+  - name: Eugene Yan
+    kind: rss
+    url: https://eugeneyan.com/rss/
+    enabled: true
+
+  # The Batch (Andrew Ng's newsletter): no public RSS as of 2026-04.
+  # Options: (a) subscribe by email and add an IMAP adapter later, or
+  # (b) wait for an official feed. Disabled for now.
+  - name: The Batch (Andrew Ng)
+    kind: rss
+    url: https://www.deeplearning.ai/the-batch/feed/
+    enabled: false

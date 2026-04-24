@@ -1,0 +1,45 @@
+# AIResearch topics — edit freely.
+# Schema per topic:
+#   name:     the short human-readable tag (used in digest output + CLAUDE.md)
+#   keywords: synonyms / technical terms the scorer should also match against
+#   weight:   relative importance (default 1.0). Use 1.5–2.0 to upweight hot topics.
+
+topics:
+  - name: ai-agents
+    keywords:
+      - agentic workflows
+      - tool use
+      - multi-agent
+      - ReAct
+      - function calling
+      - MCP
+    weight: 1.5
+
+  - name: product-management-in-ai
+    keywords:
+      - AI PM
+      - AI product
+      - GTM for AI
+      - product strategy
+      - evals
+      - llm product
+    weight: 1.5
+
+  - name: robotics-with-vla
+    keywords:
+      - VLA
+      - vision-language-action
+      - embodied AI
+      - manipulation
+      - robot policy
+      - PI-0
+      - Octo
+    weight: 1.0
+
+  - name: llm-evals
+    keywords:
+      - benchmarks
+      - evaluation
+      - red-teaming
+      - leaderboards
+    weight: 1.0

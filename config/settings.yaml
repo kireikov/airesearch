@@ -1,0 +1,16 @@
+# AIResearch runtime settings.
+
+top_n: 10
+bucket_high: 80
+bucket_medium: 60
+max_articles_per_source: 20
+excerpt_chars: 1200
+
+timezone: Europe/Moscow
+
+digest_dir: vault/wiki/digests
+seen_articles_path: seen-articles.json
+
+# Scorer LLM
+llm_provider: anthropic
+model: claude-haiku-4-5
